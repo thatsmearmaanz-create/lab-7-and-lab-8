@@ -26,3 +26,35 @@ function ticketLabel(age) {
 show("Age 8: " + ticketLabel(8));
 show("Age 30: " + ticketLabel(30));
 show("Age 70: " + ticketLabel(70));
+
+// Task 3: Array of places
+const places = ["Toronto", "Mississauga", "Ottawa", "Montreal", "Vancouver"];
+show("There are " + places.length + " places.");
+show("The last place is " + places[places.length - 1] + ".");
+for (const place of places) {
+  show(place);
+}
+
+// // Task 4: Array of objects
+const practiceItems = [
+  { title: "Latte", category: "Drinks", price: 4 },
+  { title: "Muffin", category: "Snacks", price: 3 },
+  { title: "Sandwich", category: "Meals", price: 7 },
+  { title: "Tea", category: "Drinks", price: 2 }
+];
+
+for (const item of practiceItems) {
+  show(`${item.title}: $${item.price}`);
+}
+
+// // Task 5: Function with a loop (totalPrice)
+function totalPrice(items) {
+  let total = 0;
+
+  for (const item of items) {
+    total = total + item.price;
+  }
+
+  return total;
+}
+show("Total price: $" + totalPrice(practiceItems));
