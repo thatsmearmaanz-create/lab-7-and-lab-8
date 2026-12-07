@@ -1,3 +1,5 @@
+// Ai was asked for a short code review and some small formatting changes
+
 const savedItems = [];
 
 const pageTitle = document.querySelector("#pageTitle");
@@ -64,7 +66,6 @@ const count = document.querySelector("#count");
 const filters = document.querySelector("#filters");
 const searchBox = document.querySelector("#searchBox");
 let selectedCategory = "All";
-
 function renderItems() {
   const searchText = searchBox.value.toLowerCase();
   const shownItems = items.filter(function (item) {
