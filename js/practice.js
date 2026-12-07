@@ -35,7 +35,7 @@ for (const place of places) {
   show(place);
 }
 
-// // Task 4: Array of objects
+// Task 4: Array of objects
 const practiceItems = [
   { title: "Latte", category: "Drinks", price: 4 },
   { title: "Muffin", category: "Snacks", price: 3 },
@@ -47,7 +47,7 @@ for (const item of practiceItems) {
   show(`${item.title}: $${item.price}`);
 }
 
-// // Task 5: Function with a loop (totalPrice)
+// Task 5: adds up all the prices in the array
 function totalPrice(items) {
   let total = 0;
 
